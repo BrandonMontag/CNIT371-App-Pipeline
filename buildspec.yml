@@ -1,0 +1,19 @@
+version: 0.2
+
+phases:
+  install:
+    runtime-versions:
+      python: 3.11
+    commands:
+      - pip install pytest
+  build:
+    commands:
+      - echo "Running automated unit tests..."
+      - pytest -v
+      - chmod +x scripts/*.sh
+
+artifacts:
+  files:
+    - app/**/*
+    - scripts/**/*
+    - appspec.yml
