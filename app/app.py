@@ -5,7 +5,7 @@ import os
 import socket
 import time
 
-APP_VERSION = "2.1.2"
+APP_VERSION = "2.1.3"
 PORT = 80
 START_TIME = time.time()
 
